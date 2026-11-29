@@ -1,4 +1,4 @@
-﻿# Changelog
+# Changelog
 
 ## [2026.11.29-oss] - 2026-11-29
 ### Changed
